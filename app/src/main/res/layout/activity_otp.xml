@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Phone Number + Edit -->
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvPhoneNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/default_phone_display"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size_medium"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="@dimen/margin_24"
+        android:layout_marginTop="@dimen/margin_32"/>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/ivEdit"
+        android:layout_width="@dimen/icon_size_small"
+        android:layout_height="@dimen/icon_size_small"
+        android:src="@android:drawable/ic_menu_edit"
+        android:tint="@color/black"
+        app:layout_constraintStart_toEndOf="@id/tvPhoneNumber"
+        app:layout_constraintBottom_toBottomOf="@id/tvPhoneNumber"
+        android:layout_marginStart="@dimen/margin_8"/>
+
+    <!-- Enter OTP Title -->
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvEnterOtp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/enter_otp"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size_large"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvPhoneNumber"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/margin_24"
+        android:layout_marginStart="@dimen/margin_24"
+        android:layout_marginEnd="@dimen/margin_24"/>
+
+    <!-- OTP Input -->
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/etOtp"
+        android:layout_width="@dimen/otp_input_width"
+        android:layout_height="@dimen/input_height"
+        android:background="@drawable/edit_text_background"
+        android:gravity="center"
+        android:hint="@string/otp_placeholder"
+        android:inputType="number"
+        android:maxLength="4"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size_medium"
+        app:layout_constraintTop_toBottomOf="@id/tvEnterOtp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/margin_24"
+        android:layout_marginStart="@dimen/margin_24"/>
+
+    <!-- Continue Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnContinue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/continue_btn"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="@dimen/text_size_medium"
+        android:background="@drawable/button_upgrade_background"
+        android:paddingVertical="@dimen/padding_10"
+        android:paddingHorizontal="@dimen/padding_24"
+        app:layout_constraintTop_toBottomOf="@id/etOtp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/margin_32"
+        android:layout_marginStart="@dimen/margin_24"/>
+
+    <!-- Timer -->
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/timer_finished"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size_small"
+        app:layout_constraintStart_toEndOf="@id/btnContinue"
+        app:layout_constraintBottom_toBottomOf="@id/btnContinue"
+        android:layout_marginStart="@dimen/margin_16"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
